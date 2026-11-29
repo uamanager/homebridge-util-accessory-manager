@@ -103,29 +103,27 @@
     "@eslint/core" "^1.2.1"
     levn "^0.4.1"
 
-"@homebridge/ciao@^1.4.0":
-  version "1.4.0"
-  resolved "https://registry.yarnpkg.com/@homebridge/ciao/-/ciao-1.4.0.tgz#df13e03f4ece8d16418d93c7b56c4e24bd24aaf4"
-  integrity sha512-y3KXxXv3Ct9JJEwHamEmEcZCxLjKG4YJm+FYrRPVcV6nSsTJt/pTFNYRzbvm7FrV2Rd0FyHgwzBfSyL36OQHVw==
+"@homebridge/ciao@^1.4.1":
+  version "1.4.1"
+  resolved "https://registry.yarnpkg.com/@homebridge/ciao/-/ciao-1.4.1.tgz#272cb6936a8423815a1b29a69bdc50c4f993cf94"
+  integrity sha512-Ke28MYaniI9kMqsJkbetFbhmfro0mTOyXXmyZYAkI5xyXdRMbFVR5ldXFDLyLAcs8NrW3FzJqJD+85lzNG07Gg==
   dependencies:
     debug "^4.4.3"
     fast-deep-equal "^3.1.3"
     source-map-support "^0.5.21"
     tslib "^2.9.1"
 
-"@homebridge/hap-nodejs@2.3.0":
-  version "2.3.0"
-  resolved "https://registry.yarnpkg.com/@homebridge/hap-nodejs/-/hap-nodejs-2.3.0.tgz#b49c60774b7728ed84f0855b6076826f12c964dc"
-  integrity sha512-9TqyGMf0ad5HMob0yMIppDcdK18TZ0+nz7LjQKnfiMEmPnkvhXfxNiyIxNQt81HoqXNjE9MQ3ltM3/s4VlnV9w==
+"@homebridge/hap-nodejs@2.3.1":
+  version "2.3.1"
+  resolved "https://registry.yarnpkg.com/@homebridge/hap-nodejs/-/hap-nodejs-2.3.1.tgz#e0931ce03dc614f1c9a38956b5317ca96552b22a"
+  integrity sha512-6a5lEWteH5Q9OQ51mLyFKmUs4bzY7Zj6gEIjYCPBl4ek/0jpLDZQT9GntKcfB2IWCqig1mfFrFQ3jimKbn+AXg==
   dependencies:
-    "@homebridge/ciao" "^1.4.0"
-    bonjour-hap "^3.11.0"
+    "@homebridge/ciao" "^1.4.1"
+    bonjour-hap "^3.11.1"
     dbus-native "^0.16.3"
     debug "^4.4.3"
-    fast-srp-hap "^2.0.4"
-    futoin-hkdf "^1.5.3"
+    fast-srp-hap "^2.0.5"
     source-map-support "^0.5.21"
-    tslib "^2.9.1"
 
 "@homebridge/plugin-ui-utils@~2.1.3":
   version "2.1.3"
@@ -204,71 +202,71 @@
   resolved "https://registry.yarnpkg.com/@leichtgewicht/ip-codec/-/ip-codec-2.0.5.tgz#4fc56c15c580b9adb7dc3c333a134e540b44bfb1"
   integrity sha512-Vo+PSpZG2/fmgmiNzYK9qWRh8h/CHrwD0mo1h1DzL4yzHNSfWYujGTYsWGreD000gcgmZ7K4Ys6Tx9TxtsKdDw==
 
-"@matter/general@0.18.0":
-  version "0.18.0"
-  resolved "https://registry.yarnpkg.com/@matter/general/-/general-0.18.0.tgz#a4ef889f6b60d13730dfc7d4a4ed4b2a0f59e9c3"
-  integrity sha512-/gk5qFk1+O5LT5XdqLidehh9nZE1QuTSzmeDxE4J5ZgbK3/nLXjI4+81Q8PYLSwxbkLjPgOLUj1H1sB7ATu40Q==
+"@matter/general@0.18.1":
+  version "0.18.1"
+  resolved "https://registry.yarnpkg.com/@matter/general/-/general-0.18.1.tgz#ac44a01e763652717aa81c744c1f2edf15cff77d"
+  integrity sha512-8ysTisYf4t3H0FkyRjIZSzVU+wqBDkvG6xAEp1cbhbmaMNRfZC89eu2R8ssKBJE5JSglzz/i3TOt4Wc/83zjLg==
   dependencies:
     "@noble/curves" "^2.4.0"
     "@noble/hashes" "^2.4.0"
     "@noble/post-quantum" "^0.7.1"
 
-"@matter/main@0.18.0":
-  version "0.18.0"
-  resolved "https://registry.yarnpkg.com/@matter/main/-/main-0.18.0.tgz#e21ffc23c17be5d93f9f4aa28fe2eeb86b2a80ea"
-  integrity sha512-4L/SzEJUqquePcxxrLxO+7AD6443YHHlf/eDIIJGGCngYx4Z7x/hiVFPxoPBdF2KpxgCquPmqb4Nyho8ABsNjw==
+"@matter/main@0.18.1":
+  version "0.18.1"
+  resolved "https://registry.yarnpkg.com/@matter/main/-/main-0.18.1.tgz#0601626f6423b1d4046e51060c533f9c78a98673"
+  integrity sha512-dzRvPy+h6Dl7enJRI60M7YUNxu1pkh5s0n5nr9qhk6rbs0B/9FoD9IEGxuQZ5J53hS4VgJiZy8ZBrHJW91kkmg==
   dependencies:
-    "@matter/general" "0.18.0"
-    "@matter/model" "0.18.0"
-    "@matter/node" "0.18.0"
-    "@matter/protocol" "0.18.0"
-    "@matter/types" "0.18.0"
+    "@matter/general" "0.18.1"
+    "@matter/model" "0.18.1"
+    "@matter/node" "0.18.1"
+    "@matter/protocol" "0.18.1"
+    "@matter/types" "0.18.1"
   optionalDependencies:
-    "@matter/nodejs" "0.18.0"
+    "@matter/nodejs" "0.18.1"
 
-"@matter/model@0.18.0":
-  version "0.18.0"
-  resolved "https://registry.yarnpkg.com/@matter/model/-/model-0.18.0.tgz#60fff09750214f479073b2fa9c12718beb3a95b0"
-  integrity sha512-tk07q2fU6A0hkPh+BCMteiePiSeXk3Jj+xAukU4QHBBPv8LoEEpfMQOpubnBlkvwP4h/ArKWSFxMP6TJaLPVQg==
+"@matter/model@0.18.1":
+  version "0.18.1"
+  resolved "https://registry.yarnpkg.com/@matter/model/-/model-0.18.1.tgz#77cc080aff2958fe6bc357be15d4dff1bf4a2d92"
+  integrity sha512-ovUCAoM06qQatONeSJm/ZeGv/qlqOfvtcgrPk1afnLRiEGNewyn9yY/x6bAM0RCbPmAk9uH4GwUR8lMi02Tvpw==
   dependencies:
-    "@matter/general" "0.18.0"
+    "@matter/general" "0.18.1"
 
-"@matter/node@0.18.0":
-  version "0.18.0"
-  resolved "https://registry.yarnpkg.com/@matter/node/-/node-0.18.0.tgz#25f54eb348807a2da8bb3e0dcd0b7979fa15fcf2"
-  integrity sha512-ZDpvkUH/0KnXgb/bnaTzUjlfynVEmStZMDEOVXFyZyCeaUSy06P1KCIyU39vuCvlR8WRLQ8z3Jf+eHxoW2+HNw==
+"@matter/node@0.18.1":
+  version "0.18.1"
+  resolved "https://registry.yarnpkg.com/@matter/node/-/node-0.18.1.tgz#c2d10ba0177cca46e0841e7f9e4b7360b7acd44d"
+  integrity sha512-SCgt2ARIrKUQruyf2yz70J1Un/QvpqL1/GfkM8tiZ1Zv+R5vdS4GJz3PcqZI/GZ8A1isniQwUYvMhIuoKP5HAg==
   dependencies:
-    "@matter/general" "0.18.0"
-    "@matter/model" "0.18.0"
-    "@matter/protocol" "0.18.0"
-    "@matter/types" "0.18.0"
+    "@matter/general" "0.18.1"
+    "@matter/model" "0.18.1"
+    "@matter/protocol" "0.18.1"
+    "@matter/types" "0.18.1"
 
-"@matter/nodejs@0.18.0":
-  version "0.18.0"
-  resolved "https://registry.yarnpkg.com/@matter/nodejs/-/nodejs-0.18.0.tgz#89e4b44abbc5952dddf6f08df175849ad0c7bc92"
-  integrity sha512-4du5G6hF5e81aHSc6mfWN7+feWAw3gGCNG4ZsL/xeuO27klTvvLGiIddL9E7mxVxacctjsFUnIBaAPXnnsFQkQ==
+"@matter/nodejs@0.18.1":
+  version "0.18.1"
+  resolved "https://registry.yarnpkg.com/@matter/nodejs/-/nodejs-0.18.1.tgz#1412be0926cc9d91544503cfc25f461477a5ca09"
+  integrity sha512-7pdSxFjoAPux/uB7P0dGLP7lQpsoEMwIidyiZZ8hr361D90HxPab9fUufpNoMQam3PY8oKIP7HmzG1dI+YOfnQ==
   dependencies:
-    "@matter/general" "0.18.0"
-    "@matter/node" "0.18.0"
-    "@matter/protocol" "0.18.0"
-    "@matter/types" "0.18.0"
+    "@matter/general" "0.18.1"
+    "@matter/node" "0.18.1"
+    "@matter/protocol" "0.18.1"
+    "@matter/types" "0.18.1"
 
-"@matter/protocol@0.18.0":
-  version "0.18.0"
-  resolved "https://registry.yarnpkg.com/@matter/protocol/-/protocol-0.18.0.tgz#0174caffd8db639a03bb7f4a030e7aa93707b859"
-  integrity sha512-jRN4mgWBq741JKu9/XqYtPW0Arw3gQorp/HKyuwdJx/oAUls6FX2dvJis3t+2qm5EzSr4xyYle4onl6Z46pV9Q==
+"@matter/protocol@0.18.1":
+  version "0.18.1"
+  resolved "https://registry.yarnpkg.com/@matter/protocol/-/protocol-0.18.1.tgz#1c512c623639fc2d20b5ce11f3b7e6363c8e70dc"
+  integrity sha512-LT/49Y5yVGRIWTVDMUvIZRBUyi5cTHIJTvzh0A1x8lrCtyE93pyCl/dssWfM+qgk5443vl1ZqnPZJZ6z2L6OAA==
   dependencies:
-    "@matter/general" "0.18.0"
-    "@matter/model" "0.18.0"
-    "@matter/types" "0.18.0"
+    "@matter/general" "0.18.1"
+    "@matter/model" "0.18.1"
+    "@matter/types" "0.18.1"
 
-"@matter/types@0.18.0":
-  version "0.18.0"
-  resolved "https://registry.yarnpkg.com/@matter/types/-/types-0.18.0.tgz#7e39cc12dabf1be29435f56ac1a2ba8aeba529af"
-  integrity sha512-SQqMxT5wCRMOaH1JU5Pk1/fotaMDxPVPcPapdCwhoAtIwAIv1aqiyHVqe3N2jkcxbZPmHihztJ876JbRpPo8dw==
+"@matter/types@0.18.1":
+  version "0.18.1"
+  resolved "https://registry.yarnpkg.com/@matter/types/-/types-0.18.1.tgz#5c0c87eea3dfe69b7b315f8cee63e48c05ffc930"
+  integrity sha512-9xBXt3iospSGLEWRlWqFsxw7N+dey57tLHdkE+ydq9UdxBKIIOuCJk6FcFBBvqTcTBDCyZ3DJrSa5Zh2ArSZJQ==
   dependencies:
-    "@matter/general" "0.18.0"
-    "@matter/model" "0.18.0"
+    "@matter/general" "0.18.1"
+    "@matter/model" "0.18.1"
 
 "@noble/ciphers@2.4.0":
   version "2.4.0"
@@ -553,10 +551,10 @@ bonjour-hap@^3.10.0:
     multicast-dns "^7.2.5"
     multicast-dns-service-types "^1.1.0"
 
-bonjour-hap@^3.11.0:
-  version "3.11.0"
-  resolved "https://registry.yarnpkg.com/bonjour-hap/-/bonjour-hap-3.11.0.tgz#8a261c79a526e041b399ebca71b9511b9aa1e9b2"
-  integrity sha512-JQeNwR7L1QeZj7NMnfqDW+M93Sz6mJNAHvOSu1MOGXBPUTnQlBY4i6+cKKZP4qi99BzcKginHWQf4NQNirXbRA==
+bonjour-hap@^3.11.1:
+  version "3.11.1"
+  resolved "https://registry.yarnpkg.com/bonjour-hap/-/bonjour-hap-3.11.1.tgz#3a4552d449d147135198aec813be1c733436cd86"
+  integrity sha512-MA8tIi0IzNa3vlo+cCUai7QK4lgZ4lDQcKWT+w52jUaw/OoBL8MOo0DkqBsVX0Bj7CRu51Kc3s3LpMg1mme1yw==
   dependencies:
     dns-packet "^5.6.1"
     fast-deep-equal "^3.1.3"
@@ -642,10 +640,10 @@ cliui@^9.0.1:
     strip-ansi "^7.1.0"
     wrap-ansi "^9.0.0"
 
-commander@15.0.0:
-  version "15.0.0"
-  resolved "https://registry.yarnpkg.com/commander/-/commander-15.0.0.tgz#96f3961f12adac1799ef3fbd8bc61d40572d1b11"
-  integrity sha512-z67u4ZhzCL/Tydu1lJARtEZYWbWaN7oYLHbsuzocr6y4N6WZAagG3RQ4FW61V1/0+jImpj293XfrcYnd1qxtPg==
+commander@15.1.0:
+  version "15.1.0"
+  resolved "https://registry.yarnpkg.com/commander/-/commander-15.1.0.tgz#397e6a353fda8e9d4e1eb9e3c0c28644cfd69406"
+  integrity sha512-cgnQ88TRrWcC7pVq46RzJVRMktu3W2RcbnoidnfBsl1bmDCBwJS/udcIZpKoCrbAYYaCqsz1yZCVIgbIaU3ddQ==
 
 commit-and-tag-version@13.5.0:
   version "13.5.0"
@@ -931,10 +929,10 @@ fast-levenshtein@^2.0.6:
   resolved "https://registry.yarnpkg.com/fast-levenshtein/-/fast-levenshtein-2.0.6.tgz#3d8a5c66883a16a30ca8643e851f19baa7797917"
   integrity sha512-DCXu6Ifhqcks7TZKY3Hxp3y6qphY5SJZmrWMDrKcERSOXWQdMhU9Ig/PYrzyw/ul9jOIyh0N4M0tbC5hodg8dw==
 
-fast-srp-hap@^2.0.4:
-  version "2.0.4"
-  resolved "https://registry.yarnpkg.com/fast-srp-hap/-/fast-srp-hap-2.0.4.tgz#9db296e21a5143951310f99e5a74290106467811"
-  integrity sha512-lHRYYaaIbMrhZtsdGTwPN82UbqD9Bv8QfOlKs+Dz6YRnByZifOh93EYmf2iEWFtkOEIqR2IK8cFD0UN5wLIWBQ==
+fast-srp-hap@^2.0.5:
+  version "2.0.5"
+  resolved "https://registry.yarnpkg.com/fast-srp-hap/-/fast-srp-hap-2.0.5.tgz#32e3b846bbdaa1a7fb6182043f44c0b74c558e94"
+  integrity sha512-fIGwbIqiFGHjrCDd/XfjGg3aQ5CYswAViBw2jig699BUfucVv6pJ9ubET6S/NIeFQ2MgbgD63nBZZcZ3QK9jIQ==
 
 fast-xml-builder@^1.3.2:
   version "1.3.2"
@@ -1040,11 +1038,6 @@ fsevents@~2.3.2:
   resolved "https://registry.yarnpkg.com/fsevents/-/fsevents-2.3.3.tgz#cac6407785d03675a2a5e1a5305c697b347d90d6"
   integrity sha512-5xoDfX+fL7faATnagmWPpbFtwh/R77WmMMqqHGS65C3vvB0YHrgF+B1YmZ3441tMj5n63k0212XNoJwzlhffQw==
 
-futoin-hkdf@^1.5.3:
-  version "1.5.3"
-  resolved "https://registry.yarnpkg.com/futoin-hkdf/-/futoin-hkdf-1.5.3.tgz#6c8024f2e1429da086d4e18289ef2239ad33ee35"
-  integrity sha512-SewY5KdMpaoCeh7jachEWFsh1nNlaDjNHZXWqL5IGwtpEYHTgkr2+AMCgNwKWkcc0wpSYrZfR7he4WdmHFtDxQ==
-
 get-caller-file@^2.0.5:
   version "2.0.5"
   resolved "https://registry.yarnpkg.com/get-caller-file/-/get-caller-file-2.0.5.tgz#4f94412a82db32f36e3b0b9741f8a97feb031f7e"
@@ -1070,9 +1063,9 @@ glob-parent@~5.1.2:
     is-glob "^4.0.1"
 
 graceful-fs@^4.1.6, graceful-fs@^4.2.0:
-  version "4.2.11"
-  resolved "https://registry.yarnpkg.com/graceful-fs/-/graceful-fs-4.2.11.tgz#4183e4e8bf08bb6e05bbb2f7d2e0c8f712ca40e3"
-  integrity sha512-RbJ5/jmFcNNCcDV5o9eTnBLJ/HszWV0P73bc+Ff4nS/rJj+YaS6IGyiOL0VoBYX+l1Wrl3k63h/KrH+nhJ0XvQ==
+  version "4.2.12"
+  resolved "https://registry.yarnpkg.com/graceful-fs/-/graceful-fs-4.2.12.tgz#7f6162dee07bc600281cea1b038e5f7cf215a6c2"
+  integrity sha512-iuyGF2E4oafQfPsRrG2wtY2ILupMhvtdrhzrxB+0VcjsPpSPttpfYdjnGFGsTi5MaJFjI1jOKHPQ6UTbTj9TAw==
 
 has-flag@^3.0.0:
   version "3.0.0"
@@ -1104,17 +1097,18 @@ homebridge-lib@^7.3.1:
     hb-lib-tools "~2.2.17"
 
 homebridge@^2.0.0-beta.0:
-  version "2.5.0"
-  resolved "https://registry.yarnpkg.com/homebridge/-/homebridge-2.5.0.tgz#54185aedab95ad97608923d00c0367c05551e706"
-  integrity sha512-6uTzUFltCZRfEAzA/uGP0G297jEI3WAVIwYdbl75KU1/Gc0J2sL+9eu1GsiSNmSmYY7BILXL31MhCQRCqSLUYg==
+  version "2.5.1"
+  resolved "https://registry.yarnpkg.com/homebridge/-/homebridge-2.5.1.tgz#4b50629c6d64fc64be8af3fbae683b5a7d65dc5d"
+  integrity sha512-l+4YaTsaRDH3yXJRgyW7B8l4mi5Zu2vNG4kD47nBAJyAgHfLLxpg2eLuDqDb+FGn3RcdkQVDevBmvNXQf/kAfw==
   dependencies:
-    "@homebridge/hap-nodejs" "2.3.0"
-    "@matter/main" "0.18.0"
+    "@homebridge/hap-nodejs" "2.3.1"
+    "@matter/main" "0.18.1"
+    "@matter/nodejs" "0.18.1"
     chalk "6.0.1"
-    commander "15.0.0"
+    commander "15.1.0"
     fs-extra "11.4.1"
     qrcode-terminal "0.12.0"
-    semver "7.8.5"
+    semver "7.8.6"
     source-map-support "0.5.21"
 
 hookified@^1.15.0, hookified@^1.15.1:
@@ -1441,7 +1435,12 @@ sax@>=0.6.0:
   resolved "https://registry.yarnpkg.com/sax/-/sax-1.6.1.tgz#4c23cf608c0b693ab54b4b5888e92cfe977b9843"
   integrity sha512-42tBVwLWnaQvW5zc4HbZrTuWccECCZfBi92FDuwtqxasH+JbPB3/FOKb1m222K42R4WxuxzzMsTswfzgtSu64Q==
 
-semver@7.8.5, semver@^7.5.2, semver@^7.8.5:
+semver@7.8.6, semver@^7.7.3:
+  version "7.8.6"
+  resolved "https://registry.yarnpkg.com/semver/-/semver-7.8.6.tgz#67c0cda133a3ceb6f70b803e67625bf969000424"
+  integrity sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==
+
+semver@^7.5.2, semver@^7.8.5:
   version "7.8.5"
   resolved "https://registry.yarnpkg.com/semver/-/semver-7.8.5.tgz#39b646037dd50c14fb451e7e4cac58ed8b863f69"
   integrity sha512-Y7/KDsb8LjooZpwaqGyulO6DQlksgCncchHGk+sZIY4SBvUocMBEFH5Ur1fI4dV+Jvl0w6cjvucaIi40puRioA==
@@ -1450,11 +1449,6 @@ semver@^7.5.3, semver@^7.7.2, semver@^7.7.4:
   version "7.7.4"
   resolved "https://registry.yarnpkg.com/semver/-/semver-7.7.4.tgz#28464e36060e991fa7a11d0279d2d3f3b57a7e8a"
   integrity sha512-vFKC2IEtQnVhpT78h1Yp8wzwrf8CM+MzKMHGJZfBtzhZNycRFnXsHk6E5TxIkkMsgNS7mdX3AGB7x2QM2di4lA==
-
-semver@^7.7.3:
-  version "7.8.6"
-  resolved "https://registry.yarnpkg.com/semver/-/semver-7.8.6.tgz#67c0cda133a3ceb6f70b803e67625bf969000424"
-  integrity sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==
 
 shebang-command@^2.0.0:
   version "2.0.0"
