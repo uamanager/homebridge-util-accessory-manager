@@ -20,7 +20,16 @@
     hashery "^1.5.1"
     keyv "^5.6.0"
 
-"@conventional-changelog/git-client@3.2.0", "@conventional-changelog/git-client@^3.1.2", "@conventional-changelog/git-client@^3.2.0":
+"@conventional-changelog/git-client@3.2.1":
+  version "3.2.1"
+  resolved "https://registry.yarnpkg.com/@conventional-changelog/git-client/-/git-client-3.2.1.tgz#c7e8b14662f7a3c019720e0f48bb80fd9a94d1c7"
+  integrity sha512-g1CPcBO0NroS+gKeVqdFsLBwc4CJ2R8h9ZF8QgJi1Ou4UA3WDrSe6X/lc++YAlg+plU8NYSWPqXFambHZGvIVw==
+  dependencies:
+    "@simple-libs/child-process-utils" "^2.0.0"
+    "@simple-libs/stream-utils" "^2.0.1"
+    verkit "^0.5.0"
+
+"@conventional-changelog/git-client@^3.1.2", "@conventional-changelog/git-client@^3.2.0":
   version "3.2.0"
   resolved "https://registry.yarnpkg.com/@conventional-changelog/git-client/-/git-client-3.2.0.tgz#69e783d11d172c8940c531f750e7d9644decfb72"
   integrity sha512-sD/E0vzpkoDz/dqM1Hhv0ihC4KBw6RXjefeO8SG1XrX+wGkMxe1pKeedkKDPCtr2JjuhbuS9aJNgOvnT8hbeBw==
@@ -38,6 +47,11 @@
   version "1.4.0"
   resolved "https://registry.yarnpkg.com/@conventional-changelog/template/-/template-1.4.0.tgz#30a8680f2ab8d3a60a08e86bebb33fe8f0f8f100"
   integrity sha512-aalGyl7dbB5PArRebDIX43ZvBlXrYm9uWzGJ26t+4SzJVPsOuvfILGGbw5X4yX7i50YEmJ8zvbiWnqH/AAnZqg==
+
+"@conventional-changelog/template@^1.4.2":
+  version "1.4.2"
+  resolved "https://registry.yarnpkg.com/@conventional-changelog/template/-/template-1.4.2.tgz#81013b9c6c79c7ff9ef377fb2358f4417ecfe7b9"
+  integrity sha512-yi7WlxTPq/SzXDCAKAo5IaaacwUh7qiWyosGKbnBrSUIs3gh/ygQ4kV1AQ7OoVDQBF9qmwGxpfvyEosws9abKQ==
 
 "@cspotcode/source-map-support@^0.8.0":
   version "0.8.1"
@@ -326,6 +340,11 @@
   version "2.0.0"
   resolved "https://registry.yarnpkg.com/@simple-libs/stream-utils/-/stream-utils-2.0.0.tgz#758d2a0876b4d672dac1eae212cdbab452670d3c"
   integrity sha512-fCTuZK4QBa+39Oz9l4OGfJfz+GpwCp3AqO7Zch3to99xHPgstVsRFpeQ8LNd2o1Gv8raL2mCFwiaHh7bFSp5DQ==
+
+"@simple-libs/stream-utils@^2.0.1":
+  version "2.0.1"
+  resolved "https://registry.yarnpkg.com/@simple-libs/stream-utils/-/stream-utils-2.0.1.tgz#edc5b163c7582ef7ff5ec78323e6819bfb593ef3"
+  integrity sha512-9UmAXNphfTtCuaecuE3TSfLxRL2v5Tc2N9DrAtGP0Zr/y6z3m3F/LytrO+8OvuxgV+W0vMrp2y7cOQEHmJAq3g==
 
 "@tsconfig/node10@^1.0.7":
   version "1.0.12"
@@ -636,17 +655,17 @@ commander@15.0.0:
   resolved "https://registry.yarnpkg.com/commander/-/commander-15.0.0.tgz#96f3961f12adac1799ef3fbd8bc61d40572d1b11"
   integrity sha512-z67u4ZhzCL/Tydu1lJARtEZYWbWaN7oYLHbsuzocr6y4N6WZAagG3RQ4FW61V1/0+jImpj293XfrcYnd1qxtPg==
 
-commit-and-tag-version@13.6.3:
-  version "13.6.3"
-  resolved "https://registry.yarnpkg.com/commit-and-tag-version/-/commit-and-tag-version-13.6.3.tgz#c2838f7a45d5dd4270db3b6ec315ebc9e8f89bbb"
-  integrity sha512-YEBv2gnbnVQ9HGRgTseBeFKd7ffmj7BoS+VjyLdTE5a4ropde2P0T8JDWdHTTksBKuojckZBmq4BbKFRrbcLlQ==
+commit-and-tag-version@13.6.4:
+  version "13.6.4"
+  resolved "https://registry.yarnpkg.com/commit-and-tag-version/-/commit-and-tag-version-13.6.4.tgz#1767f6609e6625201029efaee5412318d29a00c2"
+  integrity sha512-JYUKq0FBmDV08VIm1WCg+Z0rGz1kGsBec/Uw/6tPSeaqqC9Qya26//kjkMCAWLaPHpfnlA/UZh9OfaBmWOm4YA==
   dependencies:
-    "@conventional-changelog/git-client" "3.2.0"
+    "@conventional-changelog/git-client" "3.2.1"
     "@conventional-changelog/template" "1.4.1"
     chalk "^6.0.1"
     conventional-changelog "8.1.3"
     conventional-changelog-config-spec "2.1.0"
-    conventional-changelog-conventionalcommits "10.4.1"
+    conventional-changelog-conventionalcommits "10.4.3"
     conventional-recommended-bump "12.1.1"
     detect-indent "^8.0.0"
     detect-newline "^4.0.1"
@@ -668,12 +687,12 @@ conventional-changelog-config-spec@2.1.0:
   resolved "https://registry.yarnpkg.com/conventional-changelog-config-spec/-/conventional-changelog-config-spec-2.1.0.tgz#874a635287ef8b581fd8558532bf655d4fb59f2d"
   integrity sha512-IpVePh16EbbB02V+UA+HQnnPIohgXvJRxHcS5+Uwk4AT5LjzCZJm5sp/yqs5C6KZJ1jMsV4paEV13BN1pvDuxQ==
 
-conventional-changelog-conventionalcommits@10.4.1:
-  version "10.4.1"
-  resolved "https://registry.yarnpkg.com/conventional-changelog-conventionalcommits/-/conventional-changelog-conventionalcommits-10.4.1.tgz#7f53704de03014b113fb67d6fe82d5221dfeb703"
-  integrity sha512-jS1LRFSbRoAr6JbhhRy1JYfNNUj5LM3+v49hRE03CgccsiYqgdVj/RTmrw4J1rylrqijHwdOlJWiJa61JHOgHg==
+conventional-changelog-conventionalcommits@10.4.3:
+  version "10.4.3"
+  resolved "https://registry.yarnpkg.com/conventional-changelog-conventionalcommits/-/conventional-changelog-conventionalcommits-10.4.3.tgz#8fca0b929d8923ae4386b33258180434203521b0"
+  integrity sha512-QdZaVUsgAa2TGNmpiUi+oIcqW/jL4q2N4hoG9z6qoTk7LRY7/+PLBeDEqkdVtXTan1LRF7utdp3tOONOkmb+6w==
   dependencies:
-    "@conventional-changelog/template" "^1.4.0"
+    "@conventional-changelog/template" "^1.4.2"
 
 conventional-changelog-preset-loader@^6.0.1:
   version "6.0.1"
